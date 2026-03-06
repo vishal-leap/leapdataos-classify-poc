@@ -1,0 +1,91 @@
+Here's a classification of the tables and procedures from the provided input into Technical and Business related categories, presented in JSON format.
+
+```json
+{
+  "Technical": {
+    "Tables": [
+      "AssetType",
+      "CSTNode",
+      "CheckConstraint",
+      "ColumnAsset",
+      "Constraint",
+      "ForeignKeyConstraint",
+      "GTT",
+      "GodTable",
+      "KnowledgeAspect",
+      "LogicAsset",
+      "ProcedureAsset",
+      "PrimaryKeyConstraint",
+      "TableAsset",
+      "UniqueConstraint",
+      "View",
+      "ViewAsset",
+      "VirtualDatasetAsset"
+    ],
+    "Procedures": [
+      "db.awaitIndex",
+      "db.awaitIndexes",
+      "db.clearQueryCaches",
+      "db.create.setNodeVectorProperty",
+      "db.create.setRelationshipVectorProperty",
+      "db.create.setVectorProperty",
+      "db.createLabel",
+      "db.createProperty",
+      "db.createRelationshipType",
+      "db.index.fulltext.awaitEventuallyConsistentIndexRefresh",
+      "db.index.fulltext.listAvailableAnalyzers",
+      "db.index.fulltext.queryNodes",
+      "db.index.fulltext.queryRelationships",
+      "db.index.vector.createNodeIndex",
+      "db.index.vector.queryNodes",
+      "db.index.vector.queryRelationships",
+      "db.info",
+      "db.labels",
+      "db.ping",
+      "db.prepareForReplanning",
+      "db.propertyKeys",
+      "db.relationshipTypes",
+      "db.resampleIndex",
+      "db.resampleOutdatedIndexes",
+      "db.schema.nodeTypeProperties",
+      "db.schema.relTypeProperties",
+      "db.schema.visualization",
+      "db.stats.clear",
+      "db.stats.collect",
+      "db.stats.retrieve",
+      "db.stats.retrieveAllAnonymized",
+      "db.stats.status",
+      "db.stats.stop",
+      "dbms.cluster.routing.getRoutingTable",
+      "dbms.components",
+      "dbms.info",
+      "dbms.killConnection",
+      "dbms.killConnections",
+      "dbms.listCapabilities",
+      "dbms.listConfig",
+      "dbms.listConnections",
+      "dbms.queryJmx",
+      "dbms.routing.getRoutingTable",
+      "dbms.showCurrentUser",
+      "dbms.upgrade",
+      "dbms.upgradeStatus",
+      "tx.getMetaData",
+      "tx.setMetaData"
+    ]
+  },
+  "Business": {
+    "Tables": [
+      "AssetKnowledgeStatus",
+      "DataAsset",
+      "ExecutionAsset",
+      "GovernanceAsset",
+      "PackageAsset"
+    ],
+    "Procedures": []
+  }
+}
+```
+
+In this JSON structure:
+- "Technical" contains the classifications for tables and procedures that are primarily related to database management, system functionality, or technical processes.
+- "Business" includes tables that are oriented towards business logic or data assets relevant to business intelligence and governance. The "Procedures" array is empty as none were classified under Business.

@@ -1,0 +1,90 @@
+## Node labels (tables)
+- AssetKnowledgeStatus
+- AssetType
+- CSTNode
+- CheckConstraint
+- ColumnAsset
+- Constraint
+- DataAsset
+- ExecutionAsset
+- ForeignKeyConstraint
+- GTT
+- GodTable
+- GovernanceAsset
+- KnowledgeAspect
+- LogicAsset
+- PackageAsset
+- PrimaryKeyConstraint
+- ProcedureAsset
+- TableAsset
+- UniqueConstraint
+- View
+- ViewAsset
+- VirtualDatasetAsset
+
+## Relationship types
+- BELONGS_TO
+- CONSTRAINS
+- CONTAINS
+- DEPENDS_ON
+- FROM_COLUMN
+- HAS_COLUMN
+- HAS_CONSTRAINT
+- INSTANCE_OF
+- IS_SUBTYPE_OF
+- KNOWN
+- NOT_APPLICABLE
+- PARTIAL
+- REFERENCES
+- TO_COLUMN
+- UNKNOWN
+
+## Procedures
+- db.awaitIndex(db.awaitIndex(indexName :: STRING, timeOutSeconds = 300 :: INTEGER))
+- db.awaitIndexes(db.awaitIndexes(timeOutSeconds = 300 :: INTEGER))
+- db.clearQueryCaches(db.clearQueryCaches() :: (value :: STRING))
+- db.create.setNodeVectorProperty(db.create.setNodeVectorProperty(node :: NODE, key :: STRING, vector :: ANY))
+- db.create.setRelationshipVectorProperty(db.create.setRelationshipVectorProperty(relationship :: RELATIONSHIP, key :: STRING, vector :: ANY))
+- db.create.setVectorProperty(db.create.setVectorProperty(node :: NODE, key :: STRING, vector :: ANY) :: (node :: NODE))
+- db.createLabel(db.createLabel(newLabel :: STRING))
+- db.createProperty(db.createProperty(newProperty :: STRING))
+- db.createRelationshipType(db.createRelationshipType(newRelationshipType :: STRING))
+- db.index.fulltext.awaitEventuallyConsistentIndexRefresh(db.index.fulltext.awaitEventuallyConsistentIndexRefresh())
+- db.index.fulltext.listAvailableAnalyzers(db.index.fulltext.listAvailableAnalyzers() :: (analyzer :: STRING, description :: STRING, stopwords :: LIST<STRING>))
+- db.index.fulltext.queryNodes(db.index.fulltext.queryNodes(indexName :: STRING, queryString :: STRING, options = {} :: MAP) :: (node :: NODE, score :: FLOAT))
+- db.index.fulltext.queryRelationships(db.index.fulltext.queryRelationships(indexName :: STRING, queryString :: STRING, options = {} :: MAP) :: (relationship :: RELATIONSHIP, score :: FLOAT))
+- db.index.vector.createNodeIndex(db.index.vector.createNodeIndex(indexName :: STRING, label :: STRING, propertyKey :: STRING, vectorDimension :: INTEGER, vectorSimilarityFunction :: STRING))
+- db.index.vector.queryNodes(db.index.vector.queryNodes(indexName :: STRING, numberOfNearestNeighbours :: INTEGER, query :: ANY) :: (node :: NODE, score :: FLOAT))
+- db.index.vector.queryRelationships(db.index.vector.queryRelationships(indexName :: STRING, numberOfNearestNeighbours :: INTEGER, query :: ANY) :: (relationship :: RELATIONSHIP, score :: FLOAT))
+- db.info(db.info() :: (id :: STRING, name :: STRING, creationDate :: STRING))
+- db.labels(db.labels() :: (label :: STRING))
+- db.ping(db.ping() :: (success :: BOOLEAN))
+- db.prepareForReplanning(db.prepareForReplanning(timeOutSeconds = 300 :: INTEGER))
+- db.propertyKeys(db.propertyKeys() :: (propertyKey :: STRING))
+- db.relationshipTypes(db.relationshipTypes() :: (relationshipType :: STRING))
+- db.resampleIndex(db.resampleIndex(indexName :: STRING))
+- db.resampleOutdatedIndexes(db.resampleOutdatedIndexes())
+- db.schema.nodeTypeProperties(db.schema.nodeTypeProperties() :: (nodeType :: STRING, nodeLabels :: LIST<STRING>, propertyName :: STRING, propertyTypes :: LIST<STRING>, mandatory :: BOOLEAN))
+- db.schema.relTypeProperties(db.schema.relTypeProperties() :: (relType :: STRING, propertyName :: STRING, propertyTypes :: LIST<STRING>, mandatory :: BOOLEAN))
+- db.schema.visualization(db.schema.visualization() :: (nodes :: LIST<NODE>, relationships :: LIST<RELATIONSHIP>))
+- db.stats.clear(db.stats.clear(section :: STRING) :: (section :: STRING, success :: BOOLEAN, message :: STRING))
+- db.stats.collect(db.stats.collect(section :: STRING, config = {} :: MAP) :: (section :: STRING, success :: BOOLEAN, message :: STRING))
+- db.stats.retrieve(db.stats.retrieve(section :: STRING, config = {} :: MAP) :: (section :: STRING, data :: MAP))
+- db.stats.retrieveAllAnonymized(db.stats.retrieveAllAnonymized(graphToken :: STRING, config = {} :: MAP) :: (section :: STRING, data :: MAP))
+- db.stats.status(db.stats.status() :: (section :: STRING, status :: STRING, data :: MAP))
+- db.stats.stop(db.stats.stop(section :: STRING) :: (section :: STRING, success :: BOOLEAN, message :: STRING))
+- dbms.cluster.routing.getRoutingTable(dbms.cluster.routing.getRoutingTable(context :: MAP, database = null :: STRING) :: (ttl :: INTEGER, servers :: LIST<MAP>))
+- dbms.components(dbms.components() :: (name :: STRING, versions :: LIST<STRING>, edition :: STRING))
+- dbms.info(dbms.info() :: (id :: STRING, name :: STRING, creationDate :: STRING))
+- dbms.killConnection(dbms.killConnection(id :: STRING) :: (connectionId :: STRING, username :: STRING, message :: STRING))
+- dbms.killConnections(dbms.killConnections(ids :: LIST<STRING>) :: (connectionId :: STRING, username :: STRING, message :: STRING))
+- dbms.listCapabilities(dbms.listCapabilities() :: (name :: STRING, description :: STRING, value :: ANY))
+- dbms.listConfig(dbms.listConfig(searchString =  :: STRING) :: (name :: STRING, description :: STRING, value :: STRING, dynamic :: BOOLEAN, defaultValue :: STRING, startupValue :: STRING, explicitlySet :: BOOLEAN, validValues :: STRING))
+- dbms.listConnections(dbms.listConnections() :: (connectionId :: STRING, connectTime :: STRING, connector :: STRING, username :: STRING, userAgent :: STRING, serverAddress :: STRING, clientAddress :: STRING))
+- dbms.queryJmx(dbms.queryJmx(query :: STRING) :: (name :: STRING, description :: STRING, attributes :: MAP))
+- dbms.routing.getRoutingTable(dbms.routing.getRoutingTable(context :: MAP, database = null :: STRING) :: (ttl :: INTEGER, servers :: LIST<MAP>))
+- dbms.showCurrentUser(dbms.showCurrentUser() :: (username :: STRING, roles :: LIST<STRING>, flags :: LIST<STRING>))
+- dbms.upgrade(dbms.upgrade() :: (status :: STRING, upgradeResult :: STRING))
+- dbms.upgradeStatus(dbms.upgradeStatus() :: (status :: STRING, description :: STRING, resolution :: STRING))
+- tx.getMetaData(tx.getMetaData() :: (metadata :: MAP))
+- tx.setMetaData(tx.setMetaData(data :: MAP))
